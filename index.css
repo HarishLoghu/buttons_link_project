@@ -1,0 +1,67 @@
+body{
+  background-color: black;
+}
+.container{
+   background-color: rgb(43, 42, 42);
+   color: aliceblue;
+   width: 400px;
+   height: 580px;
+   border-radius: 10px;
+   margin-left: auto;
+   margin-right: auto;
+  text-align: center;
+  margin-top: 100px;
+  position: relative;
+}
+
+#image{
+  border-radius: px;
+  display:block;
+  margin-left: auto;
+  margin-right: auto;
+  height: 140px;
+  padding-top: 40px;
+  /* padding-top: 50px; */
+  
+}
+
+#addres{
+  color: rgb(185, 233, 88);
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center;
+  margin-top: 5px;
+  
+}
+
+#buttons{
+  display:flex ;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  padding: 20px;
+}
+
+#buttons button{
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: rgb(85, 81, 81);
+  width: 350px;
+  color: whitesmoke;
+}
+
+#buttons button:hover{
+  background-color: rgb(152, 151, 151);
+  cursor: pointer;
+}
+
+#name{
+  text-align: center;
+  margin-bottom: 0px;
+}
+
+#text{
+  color: rgb(220, 220, 213);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
